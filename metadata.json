@@ -1,0 +1,6 @@
+{
+  "name": "Midad",
+  "description": "An editorial, human-crafted Android AI chat client where you connect your own API key from OpenAI, Gemini, Claude, Groq, DeepSeek, OpenRouter, or custom endpoints for fast streaming conversations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

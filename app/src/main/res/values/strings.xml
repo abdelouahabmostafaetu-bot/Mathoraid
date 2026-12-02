@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Midad</string>
+    <string name="cd_open_drawer">Open conversations archive</string>
+    <string name="cd_new_chat">Start new conversation</string>
+    <string name="cd_open_vault">Open API provider vault</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_stop_generation">Stop response generation</string>
+    <string name="cd_copy_text">Copy text</string>
+    <string name="cd_regenerate">Regenerate response</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_pin">Pin conversation</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_toggle_key_visibility">Toggle API key visibility</string>
+    <string name="cd_paste_clipboard">Paste API key from clipboard</string>
+    <string name="cd_atelier_illustration">Editorial desk notebook and fountain pen illustration</string>
+</resources>
